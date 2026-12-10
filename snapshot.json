@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T23:20:55.750764+00:00",
-  "as_of_date": "2026-11-30",
+  "generated_at": "2026-12-10T23:57:33.587415+00:00",
+  "as_of_date": "2026-12-10",
   "summary": {
     "current": {
       "equity": 8958.145129,
@@ -81,7 +81,7 @@
     },
     {
       "symbol": "GXO",
-      "status": "EXIT_RECOMMENDED",
+      "status": "WATCH",
       "quantity": 30.825023,
       "entry_price": 55.15,
       "opened_date": "2026-11-05"
